@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sai Kumar Reddy — Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursorFollower"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">SK<span class="dot">.</span></div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" class="nav-link">Home</a></li>
+      <li><a href="#about" class="nav-link">About</a></li>
+      <li><a href="#skills" class="nav-link">Skills</a></li>
+      <li><a href="#projects" class="nav-link">Projects</a></li>
+      <li><a href="#contact" class="nav-link">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="grid-lines"></div>
+      <div class="orb-wrap orb-wrap-1"><div class="orb orb-1"></div></div>
+      <div class="orb-wrap orb-wrap-2"><div class="orb orb-2"></div></div>
+    </div>
+
+    <!-- Gold decorative lines (hero) -->
+    <div class="gold-lines-hero">
+      <span class="gl gl-1"></span>
+      <span class="gl gl-2"></span>
+      <span class="gl gl-3"></span>
+    </div>
+
+    <div class="hero-inner">
+      <!-- LEFT: text content -->
+      <div class="hero-content">
+        <div class="hero-eyebrow">
+          <span class="line"></span>
+          <span class="eyebrow-text">Available for work</span>
+        </div>
+        <h1 class="hero-name">
+          <span class="name-line" data-text="Sai Kumar">Sai Kumar</span>
+          <span class="name-line italic" data-text="Reddy">Reddy</span>
+        </h1>
+        <p class="hero-role">
+          <span class="role-bracket">[</span>
+          Backend Developer
+          <span class="role-bracket">]</span>
+        </p>
+        <p class="hero-tagline">Crafting scalable systems with precision and purpose.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">View Work</a>
+          <a href="#contact" class="btn btn-ghost">Let's Talk →</a>
+        </div>
+      </div>
+
+      <!-- RIGHT: animated visual panel -->
+      <div class="hero-visual" aria-hidden="true">
+        <div class="hv-frame">
+          <div class="hv-corner hv-corner--tl"></div>
+          <div class="hv-corner hv-corner--tr"></div>
+          <div class="hv-corner hv-corner--bl"></div>
+          <div class="hv-corner hv-corner--br"></div>
+
+          <!-- Animated code block -->
+          <div class="hv-code">
+            <div class="hv-code-bar">
+              <span class="hv-dot" style="background:#ff5f57"></span>
+              <span class="hv-dot" style="background:#febc2e"></span>
+              <span class="hv-dot" style="background:#28c840"></span>
+              <span class="hv-file">API.java</span>
+            </div>
+            <div class="hv-lines">
+              <div class="hv-line"><span class="kw">@RestController</span></div>
+              <div class="hv-line"><span class="kw">@RequestMapping</span><span class="str">("/api")</span></div>
+              <div class="hv-line"><span class="kw">public class</span> <span class="cls">StoreController</span> <span class="op">{</span></div>
+              <div class="hv-line indent"><span class="kw">@Autowired</span></div>
+              <div class="hv-line indent"><span class="cls">ProductService</span> <span class="var">service</span><span class="op">;</span></div>
+              <div class="hv-line"></div>
+              <div class="hv-line indent"><span class="kw">@GetMapping</span><span class="str">("/products")</span></div>
+              <div class="hv-line indent"><span class="cls">ResponseEntity</span><span class="op">&lt;</span><span class="cls">List</span><span class="op">&gt;</span> <span class="fn">getAll</span><span class="op">() {</span></div>
+              <div class="hv-line indent2"><span class="kw">return</span> <span class="cls">ResponseEntity</span></div>
+              <div class="hv-line indent2 typing-line"><span class="op">.</span><span class="fn">ok</span><span class="op">(</span><span class="var">service</span><span class="op">.</span><span class="fn">findAll</span><span class="op">());</span><span class="cursor-blink">|</span></div>
+              <div class="hv-line indent"><span class="op">}</span></div>
+              <div class="hv-line"><span class="op">}</span></div>
+            </div>
+          </div>
+
+          <!-- Floating status badges -->
+          <div class="hv-badge hv-badge--1">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>API Running</span>
+          </div>
+          <div class="hv-badge hv-badge--2">
+            <i class="fa-brands fa-java"></i>
+            <span>Spring Boot</span>
+          </div>
+          <div class="hv-badge hv-badge--3">
+            <i class="fa-solid fa-database"></i>
+            <span>MySQL</span>
+          </div>
+
+          <!-- Orbit ring -->
+          <div class="hv-orbit">
+            <div class="hv-orbit-ring"></div>
+            <div class="hv-orbit-dot"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="flow-line-wrap flow-line-hero"><div class="flow-line fl-hero"></div></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="about section">
+    <div class="section-gold-line sgl-left"></div>
+    <div class="flow-line-wrap"><div class="flow-line"></div></div>
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">01</span>
+        <span class="label-text">About Me</span>
+      </div>
+      <div class="about-grid">
+        <div class="about-image-wrap">
+          <div class="about-image-frame">
+            <img src="profile.jpg" alt="Sai Kumar Reddy" class="about-real-photo" />
+            <div class="about-badge">
+              <i class="fa-solid fa-code"></i>
+              <span>Backend Dev</span>
+            </div>
+          </div>
+          <div class="about-image-accent"></div>
+        </div>
+        <div class="about-text">
+          <h2 class="section-title">Building things <em>worth using</em></h2>
+          <p class="about-body">
+            I'm a software developer focused on backend development and system design, working mainly with Java, Spring Boot, .NET, and Python to build scalable and secure REST APIs.
+          </p>
+          <p class="about-body">
+            I enjoy solving problems using data structures and algorithms and exploring cloud, DevOps, and AI. I've worked on projects like an E-Commerce REST API with Spring Boot, focusing on authentication, database design, and API architecture, and continue learning to build reliable software systems.
+          </p>
+          <div class="about-facts">
+            <div class="fact">
+              <span class="fact-icon"><i class="fa-solid fa-graduation-cap"></i></span>
+              <span>B.Tech in Electronics and Communication Engineering</span>
+            </div>
+            <div class="fact">
+              <span class="fact-icon"><i class="fa-solid fa-location-dot"></i></span>
+              <span>Hyderabad</span>
+            </div>
+            <div class="fact">
+              <span class="fact-icon"><i class="fa-solid fa-briefcase"></i></span>
+              <span>Open to Hybrid Roles</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get In Touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" class="skills section">
+    <div class="section-gold-line sgl-right"></div>
+    <div class="flow-line-wrap"><div class="flow-line fl-delay-1"></div></div>
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">02</span>
+        <span class="label-text">Skills</span>
+      </div>
+      <h2 class="section-title">What I <em>work with</em></h2>
+      <div class="skills-grid">
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><i class="fa-solid fa-laptop-code"></i> Frontend</h3>
+          <div class="skill-list">
+            <div class="skill-item"><div class="skill-header"><span>HTML &amp; CSS</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>JavaScript</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>React.js</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>TypeScript</span></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><i class="fa-solid fa-server"></i> Backend</h3>
+          <div class="skill-list">
+            <div class="skill-item"><div class="skill-header"><span>Java</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>Spring Boot</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>Python</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>MySQL</span></div></div>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <h3 class="skill-cat-title"><i class="fa-solid fa-cloud"></i> DevOps &amp; Tools</h3>
+          <div class="skill-list">
+            <div class="skill-item"><div class="skill-header"><span>Git &amp; GitHub</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>Docker</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>AWS</span></div></div>
+            <div class="skill-item"><div class="skill-header"><span>Maven</span></div></div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="tech-tags">
+        <span class="tag">Tailwind CSS</span>
+        <span class="tag">MongoDB</span>
+        <span class="tag">CI/CD</span>
+        <span class="tag">REST APIs</span>
+        <span class="tag">WebSockets</span>
+        <span class="tag">Postman</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="projects section">
+    <div class="section-gold-line sgl-left"></div>
+    <div class="flow-line-wrap"><div class="flow-line fl-delay-2"></div></div>
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">03</span>
+        <span class="label-text">Projects</span>
+      </div>
+      <h2 class="section-title">Selected <em>Work</em></h2>
+      <div class="projects-title-lines">
+        <span class="ptl ptl-1"></span>
+        <span class="ptl ptl-2"></span>
+        <span class="ptl ptl-3"></span>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card featured">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--c: #1a2a1a">
+              <i class="fa-solid fa-camera"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/skreddie/Hidden-Capture" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">01</div>
+            <h3 class="project-title">Android Hidden Camera</h3>
+            <p class="project-desc">A mobile utility app that captures photos discreetly in the background without displaying the camera interface. Runs silently via background services while the device screen appears normal — exploring Android background processes, camera APIs, and system permissions.</p>
+            <div class="project-stack">
+              <span>Java</span><span>Android SDK</span><span>Camera API</span><span>Background Services</span><span>Android Studio</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card featured">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--c: #1a2a3a">
+              <i class="fa-solid fa-store"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/skreddie/spring-boot-store-api" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">02</div>
+            <h3 class="project-title">E-Commerce Store REST API</h3>
+            <p class="project-desc">A backend RESTful application simulating core e-commerce functionality — product management, user registration, role-based authorization, and order processing. Built with clean architecture principles, JWT authentication, and full database integration.</p>
+            <div class="project-stack">
+              <span>Java</span><span>Spring Boot</span><span>Spring Security</span><span>JWT</span><span>Hibernate / JPA</span><span>MySQL</span><span>Maven</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card featured">
+          <div class="project-image">
+            <div class="project-img-placeholder" style="--c: #2a1a3a">
+              <i class="fa-solid fa-microphone"></i>
+            </div>
+            <div class="project-overlay">
+              <a href="https://github.com/skreddie/Voice_Assistant" class="project-link" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i> Source</a>
+            </div>
+          </div>
+          <div class="project-info">
+            <div class="project-num">03</div>
+            <h3 class="project-title">Python Voice Assistant</h3>
+            <p class="project-desc">An AI-based voice assistant that processes spoken commands to open applications, search information, and execute system commands. Converts speech-to-text, interprets intent, and acts — demonstrating practical use of speech recognition and Python automation libraries.</p>
+            <div class="project-stack">
+              <span>Python</span><span>SpeechRecognition</span><span>pyttsx3</span><span>PyAudio</span><span>OS Automation</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact section">
+    <div class="section-gold-line sgl-right"></div>
+    <div class="flow-line-wrap"><div class="flow-line fl-delay-3"></div></div>
+    <div class="container">
+      <div class="section-label">
+        <span class="label-num">04</span>
+        <span class="label-text">Contact</span>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-left">
+          <h2 class="section-title">Let's build <em>together</em></h2>
+          <p class="contact-intro">
+            Have a project in mind or want to discuss a role? I'd love to hear from you.
+            My inbox is always open.
+          </p>
+          <div class="contact-info">
+            <a href="mailto:saikumarreddy648@gmail.com" class="contact-item">
+              <i class="fa-solid fa-envelope"></i>
+              <span>saikumarreddy648@gmail.com</span>
+            </a>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/skreddie" target="_blank" rel="noopener" class="social-link" aria-label="GitHub">
+              <i class="fa-brands fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/sai-kumar-reddy-08267b268/" target="_blank" rel="noopener" class="social-link" aria-label="LinkedIn">
+              <i class="fa-brands fa-linkedin-in"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener" class="social-link" aria-label="Twitter">
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a href="https://dribbble.com" target="_blank" rel="noopener" class="social-link" aria-label="Dribbble">
+              <i class="fa-brands fa-dribbble"></i>
+            </a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form id="contactForm" class="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="9ca0de53-1e8c-432e-b182-ed539be9fc09">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Smith" required />
+              <span class="form-error" id="nameError"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+              <span class="form-error" id="emailError"></span>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">
+              <span class="btn-text">Send Message</span>
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <i class="fa-solid fa-circle-check"></i> Message sent! I'll get back to you soon.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-logo">SK<span class="dot">.</span></div>
+      <p class="footer-copy">© 2026 Sai Kumar Reddy. Designed &amp; Built with ♥</p>
+      <a href="#home" class="footer-top" aria-label="Back to top">
+        <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
